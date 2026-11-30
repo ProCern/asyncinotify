@@ -39,4 +39,4 @@ documentation = 'https://asyncinotify.readthedocs.io/'
 
 [build-system]
 build-backend = "flit_core.buildapi"
-requires = ["flit_core >=3.12,<4"]
+requires = ["flit_core >=3.12,<5"]
